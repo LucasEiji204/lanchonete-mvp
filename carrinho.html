@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seu pedido — Lanchonete da Dona Márcia</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <a href="index.html">← Voltar ao cardápio</a>
+    <h1>Seu pedido</h1>
+
+    <!-- US02: itens do carrinho com botões − / +, remover e total -->
+    <section id="itens-carrinho">
+      <p class="texto-suave">Seu carrinho está vazio.</p>
+    </section>
+
+    <!-- US03: nome e telefone obrigatórios; salvar o pedido no Firestore
+         e abrir pedido.html com o número do pedido -->
+    <form id="form-pedido">
+      <label for="nome">Nome</label>
+      <input id="nome" type="text" required>
+
+      <label for="telefone">Telefone</label>
+      <input id="telefone" type="tel" required>
+
+      <p class="texto-suave">Pagamento na retirada, no balcão.</p>
+      <button class="botao" type="submit" disabled>Enviar pedido</button>
+    </form>
+  </div>
+
+  <script src="js/firebase-config.js"></script>
+</body>
+</html>

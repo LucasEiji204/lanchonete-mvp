@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel do balcão — Lanchonete da Dona Márcia</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="container" style="max-width: 1200px">
+    <h1>Painel do balcão</h1>
+    <p class="texto-suave">Pedidos em ordem de chegada.</p>
+    <!-- US06 e US08: área para gerenciar o cardápio (editar, adicionar, esgotado) -->
+  </header>
+
+  <!-- US04: pedidos não retirados em ordem de chegada, sem recarregar a página.
+       US05: botão para avançar o status; "Retirado" tira o pedido da fila. -->
+  <main class="painel">
+    <section id="coluna-recebido">
+      <h2>Recebido</h2>
+    </section>
+    <section id="coluna-em-preparo">
+      <h2>Em preparo</h2>
+    </section>
+    <section id="coluna-pronto">
+      <h2>Pronto</h2>
+    </section>
+  </main>
+
+  <script src="js/firebase-config.js"></script>
+</body>
+</html>

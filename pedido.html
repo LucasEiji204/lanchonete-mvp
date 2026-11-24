@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seu pedido — Lanchonete da Dona Márcia</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- US03: mostrar "Pedido nº XXX recebido!" -->
+    <h1 id="titulo-pedido">Pedido recebido!</h1>
+
+    <!-- US07: status atual do pedido (recebido, em preparo, pronto, retirado),
+         atualizado automaticamente quando o balcão muda o status -->
+    <section id="status-pedido">
+      <p class="texto-suave">Status: recebido</p>
+    </section>
+
+    <p class="texto-suave">Retire no balcão quando o status estiver "Pronto". Pagamento na retirada.</p>
+
+    <a class="botao" href="index.html">Fazer novo pedido</a>
+  </div>
+
+  <script src="js/firebase-config.js"></script>
+</body>
+</html>
